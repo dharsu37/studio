@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A vibrant fusion of different food ingredients and colors, representing culinary creativity.",
+      "imageUrl": "https://images.unsplash.com/photo-1717396711512-8cb37eb8f937?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmb29kJTIwZnVzaW9ufGVufDB8fHx8MTc1ODg3MDM1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food fusion"
+    }
+  ]
 }
